@@ -1,16 +1,69 @@
-# React + Vite
+# 🌍 TravelLingo
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+TravelLingo is a travel phrase learning web application designed to help travelers communicate confidently in foreign countries.
 
-Currently, two official plugins are available:
+The app provides essential travel phrases categorized by real-world situations such as Airports, Hotels, Restaurants, Transport, Shopping, and Emergencies.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- 🌎 10 Countries Supported
+- 📚 6 Travel Categories
+- 🔊 Text-to-Speech Pronunciation
+- ❤️ Save Favorite Phrases
+- 🎯 Interactive Quiz Mode
+- 🏆 Quiz Score & Badges
+- 💾 Local Storage Support
+- 📱 Mobile Responsive Design
+- 🎨 Premium Glassmorphism UI
+- 🚀 Deployed on Vercel
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🌍 Supported Countries
 
-## Expanding the ESLint configuration
+- Japan
+- France
+- Italy
+- Spain
+- Germany
+- China
+- South Korea
+- UAE
+- Thailand
+- Singapore
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📂 Travel Categories
+
+- ✈️ Airport
+- 🏨 Hotel
+- 🍜 Restaurant
+- 🚕 Transport
+- 🛍️ Shopping
+- 🚨 Emergency
+
+## 🛠️ Tech Stack
+
+- React.js
+- JavaScript
+- CSS3
+- React Router DOM
+- Local Storage API
+- Web Speech API
+- Vercel
+
+## 🚀 Live Demo
+
+Add your deployed Vercel link here.
+
+## 📸 Screenshots
+
+Add screenshots of:
+- Home Page
+- Categories Page
+- Phrases Page
+- Favorites Page
+- Quiz Page
+
+## 👩‍💻 Developed By
+
+Akshaya Taniparthi
+
+B.Tech Data Science Student
