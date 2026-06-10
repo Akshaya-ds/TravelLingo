@@ -51,16 +51,9 @@ The app provides essential travel phrases categorized by real-world situations s
 
 ## 🚀 Live Demo
 
-Add your deployed Vercel link here.
+https://travel-lingo.vercel.app/
 
-## 📸 Screenshots
 
-Add screenshots of:
-- Home Page
-- Categories Page
-- Phrases Page
-- Favorites Page
-- Quiz Page
 
 ## 👩‍💻 Developed By
 
